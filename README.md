@@ -14,3 +14,9 @@ python3 -m http.server 5195 --directory site
 ```
 
 This is a demo. The dishes, services and wording are samples. The 3D library is three.js, used under the MIT License.
+
+To put a change online, commit it and then run:
+
+```bash
+git push origin main && git subtree push --prefix site origin gh-pages
+```
